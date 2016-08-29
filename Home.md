@@ -4,7 +4,7 @@
  * Add powertop to your Android source tree under the external directory
 ```
 cd external
-git clone https://github.com/danke-sra/platform_external_powertop.git
+git clone https://github.com/danke-sra/platform_external_powertop.git powertop
 ```
 
  * Add dependencies into the external directory
